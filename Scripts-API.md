@@ -153,7 +153,7 @@ This class reads pointer delta, if the pointer delta is positive and above the s
 
 # Items
 
-## [InteractiveTile] (https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/InteractiveTile.cs)
+## [InteractiveTile](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/InteractiveTile.cs)
 
 Base class for all interactive map tiles
 ### Public Methods
