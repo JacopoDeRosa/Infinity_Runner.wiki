@@ -57,4 +57,32 @@ Can be used to store the health of any object in the game.
 `int CurrentHP { get; }`
 > Returns the current HP
 
+## [Larry](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Characters/Larry.cs)
+Main Controller class for the game character. Controls the speed of the map, the active effects on the player and wraps around the player’s health class to raise events.
+
+### Public Methods
+`void ChangeSpeed(float)`
+> Adds the value to the target speed, when the current speed differs from the target speed it will slowly change to match.
+---
+`void AddEffect(PickupEffect)`
+> Adds an effect container to the list of active effects, if an effect is already present its timer will be reset.
+---
+`void DealDamage(int)`
+> Subtracts the given value from total health
+---
+`void HealDamage(int)`
+> Adds the given value to total health
+
+### Public Variables and Properties
+`float Speed { get; }`
+> Returns the current speed;
+---
+`Stance CurrentStance { get;}`
+> Return the player character's stance;
+
+# Game Map
+TIP: To read more about map generation consult About Map Generation
+
+
+
 
