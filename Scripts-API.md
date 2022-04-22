@@ -81,7 +81,7 @@ Main Controller class for the game character. Controls the speed of the map, the
 > Return the player character's stance;
 
 # Game Map
-TIP: To read more about map generation consult About Map Generation
+TIP: To read more about map generation consult [About Map Generation](https://github.com/JacopoDeRosa/LarryTrip/wiki/About-Map-Generation)
 
 
 
