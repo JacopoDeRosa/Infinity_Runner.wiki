@@ -57,7 +57,7 @@ Can be used to store the health of any object in the game.
 `int CurrentHP { get; }`
 > Returns the current HP
 
-## [Larry](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Characters/Larry.cs)
+## [PlayerCharacter](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Characters/PlayerCharacter.cs)
 Main Controller class for the game character. Controls the speed of the map, the active effects on the player and wraps around the player’s health class to raise events.
 
 ### Public Methods
@@ -144,10 +144,10 @@ Interface that can be called  on character death to lock all scripts that provid
 `void Lock()`
 `void Unlock()`
 
-## [LarryLaneController](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/LarryLaneController.cs)
+## [PlayerLaneController](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Interaction/PlayerLaneController.cs)
 This class reads pointer clicks and the pointer’s position, if the player clicks on the left side of the screen it will try to move the character left, if the player clicks on the right of the screen it will try to move the character right.
 
-## [LarryStanceController](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/LarryStanceController.cs)
+## [PlayerStanceController](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Interaction/PlayerStanceController.cs)
 
 This class reads pointer delta, if the pointer delta is positive and above the specified threshold it will set the character’s Stance  to Jumping and set an animator trigger to make the character jump, when the character is done jumping its animator will call the ResetStance() method setting the Stance  to Running once more. If the delta is negative and below the specified threshold it will set the character’s Stance  to Sliding and set an animator trigger to make the character slide again when the slide is over the animator will call the ResetStance() method setting the Stance  to Running. If the character’s Stance isn’t set to Running no input will be processed by the class
 
