@@ -160,6 +160,78 @@ Base class for all interactive map tiles
 `virtual void Activate(PlayerCharacter)`
 > Virtual method, can be overridden by any children class, when the player character collides with an Interactive Tile it calls Activate passing itself as the argument.
 
+## [DamageTile](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/DamageTile.cs)
+`override void Activate(PlayerCharacter)`
+> Checks the character’s stance, if it is not one the immune stances the tile’s damage will be applied to the character.
 
+## [PickupTile](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/PickupTile.cs)
+`override void Activate(PlayerCharacter)`
+> Applies the provided effect to the character and disables itself to be recycled later with the chunk
 
+# Pickups
+
+## [PickUpEffect](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Pickups/PickupEffect.cs)
+
+### Public Methods
+`abstract void Begin(PlayerCharacter)`
+> Gets called by the PlayerCharacter when an effect is applied.
+---
+`abstract void End(PlayerCharacter)`
+> Gets called by the main character when the effect's container reaches its maximum lifetime.
+
+### Public Variables and Properties
+`float Duration { get; }`
+> Returns the effect's lifetime.
+
+## [HealthEffect](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Pickups/HealthEffect.cs)
+Child of PickupEffect
+
+### Public override Methods
+`override void Begin(PlayerCharacter)`
+> Applies the specified amount of healing to the character.
+
+## [SpeedEffect](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Pickups/SpeedEffect.cs)
+Child of PickupEffect
+
+### Public override Methods
+`override void Begin(PlayerCharacter)`
+> Adds the provided value to the character’s target speed.
+---
+`override void End(PlayerCharacter)`
+> Subtracts the provided value to the character’s target speed.
+
+# UI
+
+## [UI_Functions](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Functions.cs)
+
+Container for all common public methods called by UI elements
+
+### Public Methods
+`void ReloadCurrentScene()`
+> Loads a scene using the active scene index.
+---
+`void Quit()`
+> Exits the application
+---
+`void LoadMainScene()`
+> Loads the scene at build index 1
+
+## [UI_Heart](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Heart.cs)
+Script used to control a single life display.
+
+### Public Methods
+`void SetFull()`
+> Sets the target image's sprite to the Full Sprite
+---
+`void SetEmpty()`
+> Sets the target image's sprite to the Empty Sprite
+
+## [UI_Lives](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Lives.cs)
+Controller for an array of UI_Heart instances, read the hp from the health class event onHpChange.
+
+## [UI_Manager](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Manager.cs)
+Manages the various UI screens by listening to events.
+
+## [UI_Timer](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Timer.cs)
+Displays Time.time in string clock format
 
