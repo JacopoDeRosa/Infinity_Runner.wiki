@@ -83,6 +83,75 @@ Main Controller class for the game character. Controls the speed of the map, the
 # Game Map
 TIP: To read more about map generation consult [About Map Generation](https://github.com/JacopoDeRosa/LarryTrip/wiki/About-Map-Generation)
 
+## [CellObstacle](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/CellObstacle.cs)
+
+Class that provides GameObject data and Cell Type to the Map Cell Class.
+
+### Public Methods
+`void CellObstacle(ObTypes)`
+> Sets the cell Type
+
+### Public Variables and Properties
+`ObTypes CellType { get; }`
+> Returns the cell type as an enum
+---
+`GameObject CellObject { get; }`
+> Return the GameObject assigned to this cell type;
+
+## [ChunkCell](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/ChunkCell.cs)
+Main Component of the Map Chunk, each map chunk is made up of 3 Chunk Cells. Each cell contains GameObjects for all obstacle types, when a Cell is initialised it set active only the given Obstacle Type.
+
+### Public Methods
+`void Init(ObTypes)`
+>Disables active Obstacles and sets the given Obstacle GameObject as active.
+
+## [Lanes](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/ELanes.cs)
+Enum used to define each of the 3 map lanes.
+
+## [ObTypes](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/EObTypes.cs)
+Enum used to define the type of Cell Obstacle.
+
+## [MapChunk](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/MapChunk.cs)
+
+### Public Methods
+`void Init(bool)`
+> Initiates the chunk as either an obstacle or a clear path based on the provided boolean
+---
+`void ResetChunk()`
+> Resets the chunk disabling non essential objects and decorations.
+
+## [MapGenerator](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/MapGenerator.cs)
+
+Main class for handling chunk recycling and chunk movement, for more information consult [About Map Generation](https://github.com/JacopoDeRosa/LarryTrip/wiki/About-Map-Generation)
+
+## [PickupInitializer](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/PickupsInitializer.cs)
+
+### Public Methods
+`void Initialize()`
+> Chooses a random pickup to set active.
+
+# Interaction
+
+## [Stance](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/EStance.cs)
+
+Enum used to check the main character’s stance, used by tiles to calculate damage immunity by tiles and to lock controls while a stance other than running is active.
+
+## [IController](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/IController.cs)
+
+Interface that can be called  on character death to lock all scripts that provide user input to the character.
+
+### Public Methods
+`void Lock()`
+`void Unlock()`
+
+## [LarryLaneController](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/LarryLaneController.cs)
+This class reads pointer clicks and the pointer’s position, if the player clicks on the left side of the screen it will try to move the character left, if the player clicks on the right of the screen it will try to move the character right.
+
+## [LarryStanceController](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/LarryStanceController.cs)
+
+This class reads pointer delta, if the pointer delta is positive and above the specified threshold it will set the character’s Stance  to Jumping and set an animator trigger to make the character jump, when the character is done jumping its animator will call the ResetStance() method setting the Stance  to Running once more. If the delta is negative and below the specified threshold it will set the character’s Stance  to Sliding and set an animator trigger to make the character slide again when the slide is over the animator will call the ResetStance() method setting the Stance  to Running. If the character’s Stance isn’t set to Running no input will be processed by the class
+
+
 
 
 
