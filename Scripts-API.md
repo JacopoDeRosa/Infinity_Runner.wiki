@@ -6,7 +6,7 @@ within the project.
 
 # Audio
 
-## [AudioSourceLoop](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Audio/AudioSourceLoop.cs)
+## [AudioSourceLoop](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Audio/AudioSourceLoop.cs)
 
 Audio Source Loop is a mono class that reads data from a Loopable Audio Clip and wraps around a pre-existing audio source allowing it to play pre-cut pieces of an audio clip without needing to load more than 1 clip in memory.
 
@@ -15,7 +15,7 @@ Audio Source Loop is a mono class that reads data from a Loopable Audio Clip and
 `void SetNewClip(LoopableAudioClip)` 
 > Resets the audio source’s time and starts playing the provided clip.
 
-## [LoopableAudioClip](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Audio/LoopableAudioClip.cs)
+## [LoopableAudioClip](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Audio/LoopableAudioClip.cs)
 
 A ScriptableObject that contains a reference to an AudioClip, an array of Vector2's to define its loopable segments and a float to define the intro length, the intro can never be played twice and always starts from 0 hence the float instead of a Vector2.
 
@@ -31,7 +31,7 @@ A ScriptableObject that contains a reference to an AudioClip, an array of Vector
 
 # Characters
 
-## [EffectContainer](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Characters/EffectContainer.cs)
+## [EffectContainer](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Characters/EffectContainer.cs)
 
 This class is used as a data container for the main character status effects, it stores the active effect, its lifetime, and its current time.
 
@@ -45,7 +45,7 @@ This class is used as a data container for the main character status effects, it
 `bool Equals(object)`
 > Returns true if the provided object is an EffectContainer with the same active effect.
 
-## [Health](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Characters/Health.cs)
+## [Health](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Characters/Health.cs)
 
 Can be used to store the health of any object in the game.
 
@@ -81,9 +81,9 @@ Main Controller class for the game character. Controls the speed of the map, the
 > Return the player character's stance;
 
 # Game Map
-TIP: To read more about map generation consult [About Map Generation](https://github.com/JacopoDeRosa/LarryTrip/wiki/About-Map-Generation)
+TIP: To read more about map generation consult [About Map Generation](https://github.com/JacopoDeRosa/Infinity_Runner/wiki/About-Map-Generation)
 
-## [CellObstacle](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/CellObstacle.cs)
+## [CellObstacle](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/CellObstacle.cs)
 
 Class that provides GameObject data and Cell Type to the Map Cell Class.
 
@@ -98,20 +98,20 @@ Class that provides GameObject data and Cell Type to the Map Cell Class.
 `GameObject CellObject { get; }`
 > Return the GameObject assigned to this cell type;
 
-## [ChunkCell](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/ChunkCell.cs)
+## [ChunkCell](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/ChunkCell.cs)
 Main Component of the Map Chunk, each map chunk is made up of 3 Chunk Cells. Each cell contains GameObjects for all obstacle types, when a Cell is initialised it set active only the given Obstacle Type.
 
 ### Public Methods
 `void Init(ObTypes)`
 >Disables active Obstacles and sets the given Obstacle GameObject as active.
 
-## [Lanes](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/ELanes.cs)
+## [Lanes](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/ELanes.cs)
 Enum used to define each of the 3 map lanes.
 
-## [ObTypes](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/EObTypes.cs)
+## [ObTypes](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/EObTypes.cs)
 Enum used to define the type of Cell Obstacle.
 
-## [MapChunk](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/MapChunk.cs)
+## [MapChunk](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/MapChunk.cs)
 
 ### Public Methods
 `void Init(bool)`
@@ -120,11 +120,11 @@ Enum used to define the type of Cell Obstacle.
 `void ResetChunk()`
 > Resets the chunk disabling non essential objects and decorations.
 
-## [MapGenerator](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/MapGenerator.cs)
+## [MapGenerator](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/MapGenerator.cs)
 
-Main class for handling chunk recycling and chunk movement, for more information consult [About Map Generation](https://github.com/JacopoDeRosa/LarryTrip/wiki/About-Map-Generation)
+Main class for handling chunk recycling and chunk movement, for more information consult [About Map Generation](https://github.com/JacopoDeRosa/Infinity_Runner/wiki/About-Map-Generation)
 
-## [PickupInitializer](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Game%20Map/PickupsInitializer.cs)
+## [PickupInitializer](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/PickupsInitializer.cs)
 
 ### Public Methods
 `void Initialize()`
@@ -132,11 +132,11 @@ Main class for handling chunk recycling and chunk movement, for more information
 
 # Interaction
 
-## [Stance](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/EStance.cs)
+## [Stance](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Interaction/EStance.cs)
 
 Enum used to check the main character’s stance, used by tiles to calculate damage immunity by tiles and to lock controls while a stance other than running is active.
 
-## [IController](https://github.com/JacopoDeRosa/LarryTrip/blob/master/Assets/Scripts/Interaction/IController.cs)
+## [IController](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Interaction/IController.cs)
 
 Interface that can be called  on character death to lock all scripts that provide user input to the character.
 
@@ -151,6 +151,14 @@ This class reads pointer clicks and the pointer’s position, if the player clic
 
 This class reads pointer delta, if the pointer delta is positive and above the specified threshold it will set the character’s Stance  to Jumping and set an animator trigger to make the character jump, when the character is done jumping its animator will call the ResetStance() method setting the Stance  to Running once more. If the delta is negative and below the specified threshold it will set the character’s Stance  to Sliding and set an animator trigger to make the character slide again when the slide is over the animator will call the ResetStance() method setting the Stance  to Running. If the character’s Stance isn’t set to Running no input will be processed by the class
 
+# Items
+
+## [InteractiveTile] (https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/InteractiveTile.cs)
+
+Base class for all interactive map tiles
+### Public Methods
+`virtual void Activate(PlayerCharacter)`
+> Virtual method, can be overridden by any children class, when the player character collides with an Interactive Tile it calls Activate passing itself as the argument.
 
 
 
