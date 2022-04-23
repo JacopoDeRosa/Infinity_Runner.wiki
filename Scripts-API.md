@@ -3,6 +3,8 @@
 Here you will find definitions for all public Methods, Variables and Properties that exist
 within the project.
 
+<details>
+<summary> Audio </summary>
 
 # Audio
 
@@ -27,7 +29,12 @@ A ScriptableObject that contains a reference to an AudioClip, an array of Vector
 > Returns the length of the intro as a float
 ---
 `AudioClip AudioClip { get; }`
-> Provides the AudioClip to be playes
+> Provides the AudioClip to be played
+
+</details>
+
+<details>
+<summary> Characters </summary>
 
 # Characters
 
@@ -80,6 +87,12 @@ Main Controller class for the game character. Controls the speed of the map, the
 `Stance CurrentStance { get;}`
 > Return the player character's stance;
 
+</details>
+
+<details>
+
+<summary> Game Map </summary>
+
 # Game Map
 TIP: To read more about map generation consult [About Map Generation](https://github.com/JacopoDeRosa/Infinity_Runner/wiki/About-Map-Generation)
 
@@ -130,6 +143,12 @@ Main class for handling chunk recycling and chunk movement, for more information
 `void Initialize()`
 > Chooses a random pickup to set active.
 
+</details>
+
+<details>
+
+<summary> Interaction </summary>
+
 # Interaction
 
 ## [Stance](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Interaction/EStance.cs)
@@ -151,6 +170,12 @@ This class reads pointer clicks and the pointer’s position, if the player clic
 
 This class reads pointer delta, if the pointer delta is positive and above the specified threshold it will set the character’s Stance  to Jumping and set an animator trigger to make the character jump, when the character is done jumping its animator will call the ResetStance() method setting the Stance  to Running once more. If the delta is negative and below the specified threshold it will set the character’s Stance  to Sliding and set an animator trigger to make the character slide again when the slide is over the animator will call the ResetStance() method setting the Stance  to Running. If the character’s Stance isn’t set to Running no input will be processed by the class
 
+</details>
+
+<details>
+
+<summary> Items </summary>
+
 # Items
 
 ## [InteractiveTile](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/InteractiveTile.cs)
@@ -167,6 +192,12 @@ Base class for all interactive map tiles
 ## [PickupTile](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/PickupTile.cs)
 `override void Activate(PlayerCharacter)`
 > Applies the provided effect to the character and disables itself to be recycled later with the chunk
+
+</details>
+
+<details>
+
+<summary> Pickups </summary>
 
 # Pickups
 
@@ -199,6 +230,12 @@ Child of PickupEffect
 ---
 `override void End(PlayerCharacter)`
 > Subtracts the provided value to the character’s target speed.
+
+</details>
+
+<details>
+
+<summary> UI </summary>
 
 # UI
 
@@ -234,4 +271,6 @@ Manages the various UI screens by listening to events.
 
 ## [UI_Timer](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Timer.cs)
 Displays Time.time in string clock format
+
+</details>
 
