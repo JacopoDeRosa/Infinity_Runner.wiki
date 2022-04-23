@@ -4,9 +4,7 @@ Here you will find definitions for all public Methods, Variables and Properties 
 within the project.
 
 <details>
-<summary> Audio </summary>
-
-# Audio
+<summary> <h1> Audio </h1> </summary>
 
 ## [AudioSourceLoop](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Audio/AudioSourceLoop.cs)
 
@@ -34,9 +32,7 @@ A ScriptableObject that contains a reference to an AudioClip, an array of Vector
 </details>
 
 <details>
-<summary> Characters </summary>
-
-# Characters
+<summary> <h1> Characters </h1> </summary>
 
 ## [EffectContainer](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Characters/EffectContainer.cs)
 
@@ -91,9 +87,8 @@ Main Controller class for the game character. Controls the speed of the map, the
 
 <details>
 
-<summary> Game Map </summary>
+<summary> <h1> Game Map </h1> </summary>
 
-# Game Map
 TIP: To read more about map generation consult [About Map Generation](https://github.com/JacopoDeRosa/Infinity_Runner/wiki/About-Map-Generation)
 
 ## [CellObstacle](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Game%20Map/CellObstacle.cs)
@@ -147,9 +142,7 @@ Main class for handling chunk recycling and chunk movement, for more information
 
 <details>
 
-<summary> Interaction </summary>
-
-# Interaction
+<summary> <h1> Interaction </h1> </summary>
 
 ## [Stance](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Interaction/EStance.cs)
 
@@ -174,9 +167,7 @@ This class reads pointer delta, if the pointer delta is positive and above the s
 
 <details>
 
-<summary> Items </summary>
-
-# Items
+<summary> <h1> Items </h1> </summary>
 
 ## [InteractiveTile](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Items/InteractiveTile.cs)
 
@@ -197,9 +188,7 @@ Base class for all interactive map tiles
 
 <details>
 
-<summary> Pickups </summary>
-
-# Pickups
+<summary> <h1> Pickups </h1> </summary>
 
 ## [PickUpEffect](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/Pickups/PickupEffect.cs)
 
@@ -235,9 +224,7 @@ Child of PickupEffect
 
 <details>
 
-<summary> UI </summary>
-
-# UI
+<summary> <h1> UI </h1> </summary>
 
 ## [UI_Functions](https://github.com/JacopoDeRosa/Infinity_Runner/blob/master/Assets/Scripts/UI/UI_Functions.cs)
 
